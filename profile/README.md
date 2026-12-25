@@ -1,1 +1,1 @@
-<img width="1344" height="756" alt="obsolete" src="https://github.com/user-attachments/assets/796fd34e-3634-4b20-a07f-114d0ec421ec" />
+<img width="1344" height="336" alt="obsolete-banner2" src="https://github.com/user-attachments/assets/925d038d-62a2-4e77-821d-860eaad88058" />
